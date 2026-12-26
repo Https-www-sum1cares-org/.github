@@ -1,5 +1,7 @@
 merge_queue:
   skip_intermediate_results: false
+  max_parallel_checks: 3
+  mode: isolated
 pull_request_rules:
   - name: Auto-merge approved PRs
     conditions:

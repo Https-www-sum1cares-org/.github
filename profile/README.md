@@ -1,12 +1,32 @@
-## Hi there 👋
+## Hi there 👋 — We're Sum1cares
 
-<!--
+**Sum1cares** is a nonprofit organization built on a simple belief: *someone cares, and that someone can be you.*
 
-**Here are some ideas to get you started:**
+We provide social services and community support programs that connect people to the resources, care, and community they need to thrive. Whether it's a family facing hardship, an individual navigating a crisis, or a neighbor who just needs to know they're not alone — Sum1cares is here.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+---
+
+### 🌱 What We Do
+
+- Connect individuals and families to critical social services
+- Build community through outreach and support programs
+- Advocate for those who need a voice
+
+### 🤝 Get Involved
+
+There are many ways to support our mission:
+
+- **Volunteer** — your time makes a real difference
+- **Donate** — help us reach more people in need
+- **Spread the word** — share our work with your community
+
+### 🔗 Connect With Us
+
+- 🌐 [sum1cares.org](https://www.sum1cares.org)
+- 📘 [Facebook](https://www.facebook.com/sum1cares)
+- 📸 [Instagram](https://www.instagram.com/sum1cares)
+- 🐦 [X / Twitter](https://twitter.com/sum1cares)
+
+---
+
+*Because somebody cares — and that somebody is us.*

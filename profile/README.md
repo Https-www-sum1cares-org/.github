@@ -23,9 +23,9 @@ There are many ways to support our mission:
 ### 🔗 Connect With Us
 
 - 🌐 [sum1cares.org](https://www.sum1cares.org)
-- 📘 [Facebook](https://www.facebook.com/sum1cares) <!-- update if handle differs -->
-- 📸 [Instagram](https://www.instagram.com/sum1cares) <!-- update if handle differs -->
-- 🐦 [X / Twitter](https://twitter.com/sum1cares) <!-- update if handle differs -->
+- 📘 [Facebook](https://www.facebook.com/sum1cares)
+- 📸 [Instagram](https://www.instagram.com/sum1cares)
+- 🐦 [X / Twitter](https://twitter.com/sum1cares)
 
 ---
 

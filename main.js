@@ -85,10 +85,16 @@ let paymentsClient = null;
  * @return {google.payments.api.PaymentsClient} Google Payments Client instance.
  */
 function getGooglePaymentsClient() {
+  // Ensure the Google Pay SDK is loaded before we try to construct the client.
+  if (!window.google || !window.google.payments || !window.google.payments.api) {
+    console.error('Google Pay SDK is not available. Make sure pay.js has loaded successfully.');
+    return null;
+  }
+
   // Check if the paymentsClient has already been initialized.
   if (paymentsClient === null) {
     // If not, create a new instance of the Google Payments Client.
-    paymentsClient = new google.payments.api.PaymentsClient({
+    paymentsClient = new window.google.payments.api.PaymentsClient({
       // Set the environment for the client ('TEST' or 'PRODUCTION').
       // `TEST` is default.
       environment: 'TEST',
@@ -153,13 +159,19 @@ function renderGooglePayButton() {
  * @returns {void}
  */
 function onGooglePayLoaded() {
+  // Get an instance of the Google Payments Client.
+  const client = getGooglePaymentsClient();
+  if (!client) {
+    console.error('Cannot initialize Google Pay because the SDK is unavailable.');
+    return;
+  }
+
   // Create a deep copy of the base Google Pay request object.
   // This ensures that any modifications made to the request object
   // do not affect the original base request.
   const req = deepCopy(baseGooglePayRequest);
 
-  // Get an instance of the Google Payments Client.
-  getGooglePaymentsClient()
+  client
     // Check if the user is ready to pay with Google Pay.
     .isReadyToPay(req)
     // Handle the response from the isReadyToPay() method.
@@ -187,6 +199,13 @@ function onGooglePayLoaded() {
  * @returns {void}
  */
 function onGooglePaymentButtonClicked() {
+  // Get an instance of the Google Payments Client.
+  const client = getGooglePaymentsClient();
+  if (!client) {
+    console.error('Cannot process payment because the Google Pay client is unavailable.');
+    return;
+  }
+
   // Create a new request data object for this request
   const req = {
     ...deepCopy(baseGooglePayRequest),
@@ -201,8 +220,7 @@ function onGooglePaymentButtonClicked() {
   // Write the data to console for debugging
   console.log('onGooglePaymentButtonClicked', req);
 
-  // Get an instance of the Google Payments Client.
-  getGooglePaymentsClient()
+  client
     // Load the payment data for the transaction.
     .loadPaymentData(req)
     .then(function (paymentData) {

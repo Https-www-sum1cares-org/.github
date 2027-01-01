@@ -2,30 +2,32 @@
 
 **Sum1cares** is a nonprofit organization built on a simple belief: *someone cares, and that someone can be you.*
 
-We provide social services and community support programs that connect people to the resources, care, and community they need to thrive. Whether it's a family facing hardship, an individual navigating a crisis, or a neighbor who just needs to know they're not alone — Sum1cares is here.
+We provide education, health guidance and resources for young people in Inglewood, California who need support or direction.
 
 ---
 
 ### 🌱 What We Do
 
-- Connect individuals and families to critical social services
-- Build community through outreach and support programs
-- Advocate for those who need a voice
+<!-- Source: the organization's own Facebook page description. James to confirm each one is current. -->
+
+- **After-school mentoring and tutoring** ⚠️ *to confirm*
+- **Sports leagues and clinics** ⚠️ *to confirm*
+- **Music and poetry camps** ⚠️ *to confirm*
+- **Community resource updates**: sharing free local food, health and enrollment events ⚠️ *to confirm*
 
 ### 🤝 Get Involved
 
 There are many ways to support our mission:
 
-- **Volunteer** — your time makes a real difference
-- **Donate** — help us reach more people in need
-- **Spread the word** — share our work with your community
+- **Volunteer**: your time makes a real difference ⚠️ *link needed*
+- **Donate**: help us reach more young people ⚠️ *link needed*
+- **Spread the word**: follow and share our [Facebook page](https://www.facebook.com/sum1cares)
 
 ### 🔗 Connect With Us
 
-- 🌐 [sum1cares.org](https://www.sum1cares.org)
+- 🌐 [sum1cares.org](https://sum1cares.org) ⚠️ *home page returned a 404 error on January 1, 2027*
 - 📘 [Facebook](https://www.facebook.com/sum1cares)
-- 📸 [Instagram](https://www.instagram.com/sum1cares)
-- 🐦 [X / Twitter](https://twitter.com/sum1cares)
+- 📸 [Instagram](https://www.instagram.com/sum1cares) ⚠️ *to confirm: last post found is from 2015*
 
 ---
 

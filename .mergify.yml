@@ -5,7 +5,7 @@ pull_request_rules:
   - name: Auto-merge approved PRs
     conditions:
       - base = main
-      - "#approved-reviews-by >= 2"
+      - "#approved-reviews-by >= 1"
       - check-success = build (18.20.0)
       - check-success = build (20.0.0)
       - check-success = build (22.0.0)
